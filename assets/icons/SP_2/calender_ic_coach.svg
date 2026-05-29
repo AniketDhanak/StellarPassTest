@@ -1,0 +1,14 @@
+<svg width="16" height="18" viewBox="0 0 16 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Calendar header (red section) -->
+  <path d="M0 5.86138C0 4.8607 0 4.36036 0.153968 3.96238C0.386194 3.36211 0.860736 2.88757 1.461 2.65534C1.85899 2.50137 2.35932 2.50137 3.36 2.50137H12.64C13.6407 2.50137 14.141 2.50137 14.539 2.65534C15.1393 2.88757 15.6138 3.36211 15.846 3.96238C16 4.36036 16 4.8607 16 5.86138V10.7871H0V5.86138Z" fill="#FF6161"/>
+  <!-- Left knob -->
+  <rect x="2.59165" y="0.305948" width="2.81668" height="3.95954" rx="1.40834" fill="#FFB7B5"/>
+  <!-- Right knob -->
+  <rect x="10.5917" y="0.305948" width="2.81668" height="3.95954" rx="1.40834" fill="#FFB7B5"/>
+  <!-- Calendar body -->
+  <rect x="0.305948" y="6.02021" width="15.3881" height="10.8167" rx="3.69405" fill="#FFB7B5" fill-opacity="0.85"/>
+  <!-- Date row 1 -->
+  <rect x="4.81617" y="9.06456" width="6.36763" height="0.653344" rx="0.326672" fill="white" fill-opacity="0.9"/>
+  <!-- Date row 2 -->
+  <rect x="4.81617" y="12.4929" width="6.36763" height="0.653344" rx="0.326672" fill="white" fill-opacity="0.9"/>
+</svg>

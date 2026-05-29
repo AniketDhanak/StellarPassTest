@@ -1,0 +1,35 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="36" height="36" rx="8" fill="white"/>
+<g clip-path="url(#clip0_1_1172)">
+<g clip-path="url(#clip1_1_1172)">
+<mask id="mask0_1_1172" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="5" y="5" width="26" height="26">
+<path d="M31 5H5V31H31V5Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_1_1172)">
+<mask id="mask1_1_1172" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="5" y="5" width="26" height="26">
+<path d="M5 5H31V31H5V5Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_1_1172)">
+<g opacity="0.25">
+<path d="M25.0668 6.97278C26.6951 8.15773 28.0146 9.74178 28.8817 11.58" stroke="#FFC6B7" stroke-width="2" stroke-linecap="round"/>
+</g>
+<path d="M23.3482 9.33881C24.58 10.2358 25.5784 11.4344 26.2349 12.8254" stroke="#FFC6B7" stroke-width="2" stroke-linecap="round"/>
+<g opacity="0.25">
+<path d="M6.5613 12.984C7.1944 11.0366 8.3111 9.3063 9.77035 7.9361" stroke="#FFC6B7" stroke-width="2" stroke-linecap="round"/>
+</g>
+<path d="M9.34395 13.8875C9.823 12.4139 10.668 11.1048 11.7717 10.0674" stroke="#FFC6B7" stroke-width="2" stroke-linecap="round"/>
+<path d="M20.8205 22.5383L20.785 23.5537C20.7568 24.3611 20.4095 25.1243 19.8186 25.6753C19.2276 26.2264 18.4415 26.5202 17.634 26.492C16.8265 26.4638 16.0628 26.1159 15.5117 25.5249C14.9606 24.934 14.6674 24.1485 14.6956 23.341L14.7311 22.3257" fill="#F3BD00"/>
+<path d="M16.6575 8.62016C16.2373 9.01199 15.99 9.55489 15.97 10.1291C14.7061 10.6736 13.614 11.5512 12.8114 12.6692C12.0088 13.7872 11.5245 15.1023 11.4122 16.4739L11.2988 19.722C11.1941 20.3921 10.9332 21.0288 10.5374 21.5796C10.1416 22.1303 9.62176 22.5811 9.02026 22.8944L26.3426 23.4993C25.7644 23.1448 25.2773 22.6588 24.9209 22.0819C24.5645 21.5049 24.3486 20.8515 24.2909 20.1757L24.4043 16.9276C24.388 15.5515 23.9966 14.2058 23.2739 13.0346C22.5513 11.8633 21.5231 10.9117 20.3003 10.2804C20.3203 9.7061 20.1115 9.14728 19.7197 8.7271C19.3279 8.30692 18.785 8.05902 18.2108 8.03897C17.6365 8.01891 17.0777 8.22834 16.6575 8.62016Z" fill="#FEE55B"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_1_1172">
+<rect width="26" height="26" fill="white" transform="translate(5 5)"/>
+</clipPath>
+<clipPath id="clip1_1_1172">
+<rect width="26" height="26" fill="white" transform="translate(5 5)"/>
+</clipPath>
+</defs>
+</svg>
